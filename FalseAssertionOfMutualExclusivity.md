@@ -1,0 +1,1 @@
+As many noted, IDH and TET2 mutations are not completely mutually exclusive.  (In TCGA, we also had a case with both IDH1 and IDH2 mutations, and this is in fact common in angioimmunoblastic T-cell leukemia/lymphoma, or AITL -- will add a link here to Wing's paper.) 
