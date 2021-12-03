@@ -5,7 +5,7 @@ Some how-to's for code review and assertions (useful when assessing whether code
 * a negative control (conflicts must be resolved before pull request can be merged, vignettes build)
 * another negative control (no conflicts, but the merge will break the build)
 
-## Logical: check within an analysis if something which "should" be true actually is
+## Logical: check whether assumptions or assertions hold
 * an assertion of mutual exclusivity in the data which should succeed
 * an assertion of mutual exclusivity in the data which should fail 
 
