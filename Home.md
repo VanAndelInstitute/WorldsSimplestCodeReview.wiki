@@ -6,7 +6,7 @@ Per Monday's discussion, let's assume we take an "all-or-nothing" approach to re
     (no conflicts, merge should succeed without resolution, vignettes build)
 * ### a [negative control](NegativeMergeControl)
     (conflicts must be resolved before pull request can be merged, vignettes build)
-* ### another [negative control](NegativeTestControl)
+* ### another [negative control](NegativeTestingControl)
     (no conflicts, but the merge will break the build)
 
 ## Logical: check whether assumptions or assertions hold
